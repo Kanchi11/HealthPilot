@@ -1,6 +1,6 @@
-# Medplum AI Concierge
+# HealthPilot
 
-A patient-facing healthcare dashboard where patients chat with an AI assistant to visualize and understand their health data. Built with **React**, **CopilotKit**, **LangGraph**, **Google Gemini**, and **Medplum FHIR**.
+A patient-facing healthcare dashboard where patients chat with an AI assistant to visualize and understand their health data. Built with **React**, **CopilotKit**, **LangGraph**, **Groq**, and **Medplum FHIR**.
 
 ---
 
@@ -8,18 +8,18 @@ A patient-facing healthcare dashboard where patients chat with an AI assistant t
 
 The patient signs in, loads their FHIR health records, and chats naturally with an AI assistant. The assistant can dynamically add, update, and remove data widgets on the dashboard — no clicking through menus. It also explains care plans, answers medication questions, and interprets health trends in plain language.
 
-The AI layer uses the [AG-UI Protocol](https://docs.ag-ui.com/introduction) via CopilotKit, which lets the LangGraph backend agent call React UI actions directly. Claude serves as the LLM powering the agent.
+The AI layer uses the [AG-UI Protocol](https://docs.ag-ui.com/introduction) via CopilotKit, which lets the LangGraph backend agent call React UI actions directly. Groq serves as the LLM inference provider.
 
 ---
 
 ## Architecture
 
 ```
-medplum-ai-concierge/
+HealthPilot/
 ├── apps/
 │   ├── web-react/      # React (Vite) frontend — Tailwind CSS + shadcn-style UI
-│   ├── api/            # Express server — CopilotKit runtime bridge
-│   └── agent/          # LangGraph agent — Claude-powered AI orchestration
+│   ├── api/            # Raw Node.js HTTP server — CopilotKit runtime bridge
+│   └── agent/          # LangGraph agent — Groq-powered AI orchestration
 ├── turbo.json
 ├── pnpm-workspace.yaml
 └── .env
@@ -31,13 +31,13 @@ Three services run together:
 |---------|------|---------|
 | `apps/web-react` | 3000 | React frontend — patient UI |
 | `apps/api` | 3001 | CopilotKit runtime — bridges frontend ↔ agent |
-| `apps/agent` | 8123 | LangGraph agent — Claude AI + tool execution |
+| `apps/agent` | 8123 | LangGraph agent — Groq AI + tool execution |
 
 ### Tech stack
 
 - **Frontend**: React 18, Vite, React Router v6, Tailwind CSS, CopilotKit React UI
-- **AI Agent**: LangGraph, LangChain, Google Gemini (`gemini-1.5-flash`)
-- **Runtime Bridge**: Express, CopilotKit Runtime
+- **AI Agent**: LangGraph, LangChain, Groq (`openai/gpt-oss-120b` via OpenAI-compatible endpoint)
+- **Runtime Bridge**: Raw Node.js HTTP, CopilotKit Runtime
 - **Health Records**: Medplum (FHIR R4)
 - **Build**: pnpm workspaces, Turbo
 
@@ -45,10 +45,10 @@ Three services run together:
 
 ## Prerequisites
 
-- Node.js 22.18+ or 24.12+
+- Node.js 22.18+
 - pnpm 9.15.0+
 - A [Medplum](https://app.medplum.com/register) project
-- A [Google Gemini](https://aistudio.google.com/app/apikey) API key (free)
+- A [Groq](https://console.groq.com) API key (free)
 - A [reCAPTCHA](https://www.google.com/recaptcha/admin/create) site key (for patient self-registration)
 
 ---
@@ -80,32 +80,27 @@ Register at [app.medplum.com/register](https://app.medplum.com/register) and not
 
 ## Environment variables
 
-Three `.env` files need to be populated — they are already present and gitignored.
+Two `.env` files need to be populated.
 
-**`.env`** (root — consumed by `apps/agent`)
+**`.env`** (root)
 ```env
+NEXT_PUBLIC_MEDPLUM_BASE_URL=https://api.medplum.com
+NEXT_PUBLIC_MEDPLUM_PROJECT_ID=your-project-id
+NEXT_PUBLIC_MEDPLUM_RECAPTCHA_SITE_KEY=your-recaptcha-site-key
+
 LANGGRAPH_DEPLOYMENT_URL=http://localhost:8123
 LANGSMITH_API_KEY=
 
-GOOGLE_API_KEY=your-google-api-key-here
-GOOGLE_MODEL=gemini-1.5-flash
+GROQ_API_KEY=your-groq-api-key-here
+GROQ_MODEL=openai/gpt-oss-120b
 ```
 
-**`apps/api/.env`**
+**`apps/agent/.env`**
 ```env
-PORT=3001
-GOOGLE_API_KEY=your-google-api-key-here
+GROQ_API_KEY=your-groq-api-key-here
+GROQ_MODEL=openai/gpt-oss-120b
 LANGGRAPH_DEPLOYMENT_URL=http://localhost:8123
 LANGSMITH_API_KEY=
-CORS_ORIGIN=http://localhost:3000
-```
-
-**`apps/web-react/src/.env`**
-```env
-REACT_APP_MEDPLUM_BASE_URL=https://api.medplum.com/
-REACT_APP_MEDPLUM_PROJECT_ID=your-project-id
-REACT_APP_MEDPLUM_RECAPTCHA_SITE_KEY=your-recaptcha-site-key
-REACT_APP_COPILOT_RUNTIME_URL=http://localhost:3001/api/copilotkit
 ```
 
 ---
@@ -234,9 +229,9 @@ apps/
 
 Add entries to the `tools` array in `apps/agent/src/agent.ts`. The agent automatically receives all registered frontend tools via CopilotKit on top of any backend tools you add.
 
-### Change the Gemini model
+### Change the Groq model
 
-Set `GOOGLE_MODEL` in `.env`. Available models: `gemini-1.5-flash` (free, fast), `gemini-1.5-pro` (more capable), `gemini-2.0-flash`.
+Set `GROQ_MODEL` in `.env` and `apps/agent/.env`. Check available models at [console.groq.com/docs/models](https://console.groq.com/docs/models).
 
 ---
 
@@ -263,5 +258,5 @@ Apache 2.0 — see [LICENSE.txt](LICENSE.txt)
 - [Medplum docs](https://www.medplum.com/docs/)
 - [CopilotKit docs](https://docs.copilotkit.ai/)
 - [LangGraph docs](https://langchain-ai.github.io/langgraphjs/)
-- [Google AI Studio](https://aistudio.google.com/) — get your free API key here
+- [Groq Console](https://console.groq.com/) — get your free API key here
 - [AG-UI Protocol](https://docs.ag-ui.com/introduction)
