@@ -1,0 +1,85 @@
+/* Third-party styles must come before Tailwind directives */
+@import '@mantine/core/styles.css';
+@import '@medplum/react/styles.css';
+@import '@copilotkit/react-ui/styles.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+/* CopilotChat dark sidebar overrides */
+.copilotkit-chat {
+  --copilot-kit-primary-color: #14b8a6;
+  --copilot-kit-background-color: #0f172a;
+  --copilot-kit-secondary-color: #1e293b;
+  --copilot-kit-separator-color: #334155;
+  --copilot-kit-font-color: #e2e8f0;
+  --copilot-kit-response-button-color: #e2e8f0;
+  --copilot-kit-response-button-background-color: #1e293b;
+  --copilot-kit-muted-text-color: #94a3b8;
+  height: 100%;
+}
+
+/* Target only CopilotKit's own message text, not custom render components */
+.copilotkit-chat [class*="Message"] p,
+.copilotkit-chat [class*="Message"] li,
+.copilotkit-chat [class*="message"] p,
+.copilotkit-chat [class*="message"] li,
+.copilotkit-chat [class*="Response"] p,
+.copilotkit-chat [class*="response"] p,
+.copilotkit-chat [class*="Markdown"] p,
+.copilotkit-chat [class*="Markdown"] li,
+.copilotkit-chat [class*="Markdown"] h1,
+.copilotkit-chat [class*="Markdown"] h2,
+.copilotkit-chat [class*="Markdown"] h3 {
+  color: #e2e8f0;
+}
+
+/* Input field — target all possible elements CopilotKit might use */
+.copilotkit-chat textarea,
+.copilotkit-chat input,
+.copilotkit-chat [contenteditable],
+.copilotkit-chat [class*="Input"] textarea,
+.copilotkit-chat [class*="input"] textarea,
+.copilotkit-chat [class*="Input"] input,
+.copilotkit-chat [class*="input"] input,
+.copilotkit-chat [class*="Textarea"],
+.copilotkit-chat [class*="textarea"] {
+  color: #e2e8f0 !important;
+  background-color: #1e293b !important;
+}
+
+/* Placeholder text */
+.copilotkit-chat textarea::placeholder,
+.copilotkit-chat input::placeholder,
+.copilotkit-chat [contenteditable]:empty::before {
+  color: #94a3b8 !important;
+}
+
+/* Input wrapper / footer area */
+.copilotkit-chat [class*="Input"],
+.copilotkit-chat [class*="input"],
+.copilotkit-chat [class*="Footer"],
+.copilotkit-chat [class*="footer"],
+.copilotkit-chat [class*="Bottom"],
+.copilotkit-chat [class*="bottom"] {
+  background-color: #1e293b !important;
+  border-top-color: #334155 !important;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }

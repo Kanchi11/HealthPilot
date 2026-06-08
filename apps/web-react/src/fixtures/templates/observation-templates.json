@@ -1,0 +1,298 @@
+{
+  "weight": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "29463-7",
+          "display": "Body weight"
+        }
+      ],
+      "text": "Weight"
+    },
+    "valueQuantity": {
+      "unit": "kg",
+      "system": "http://unitsofmeasure.org",
+      "code": "kg"
+    }
+  },
+  "bmi": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "39156-5",
+          "display": "Body mass index (BMI) [Ratio]"
+        }
+      ],
+      "text": "BMI"
+    },
+    "valueQuantity": {
+      "unit": "kg/m2",
+      "system": "http://unitsofmeasure.org",
+      "code": "kg/m2"
+    }
+  },
+  "bloodPressure": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "85354-9",
+          "display": "Blood pressure panel with all children optional"
+        }
+      ],
+      "text": "Blood Pressure"
+    },
+    "component": [
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8480-6",
+              "display": "Systolic blood pressure"
+            }
+          ]
+        },
+        "valueQuantity": {
+          "unit": "mmHg",
+          "system": "http://unitsofmeasure.org",
+          "code": "mm[Hg]"
+        }
+      },
+      {
+        "code": {
+          "coding": [
+            {
+              "system": "http://loinc.org",
+              "code": "8462-4",
+              "display": "Diastolic blood pressure"
+            }
+          ]
+        },
+        "valueQuantity": {
+          "unit": "mmHg",
+          "system": "http://unitsofmeasure.org",
+          "code": "mm[Hg]"
+        }
+      }
+    ]
+  },
+  "heartRate": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8867-4",
+          "display": "Heart rate"
+        }
+      ],
+      "text": "Heart Rate"
+    },
+    "valueQuantity": {
+      "unit": "bpm",
+      "system": "http://unitsofmeasure.org",
+      "code": "/min"
+    }
+  },
+  "glucose": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "2339-0",
+          "display": "Glucose [Mass/volume] in Blood"
+        }
+      ],
+      "text": "Fasting Glucose"
+    },
+    "valueQuantity": {
+      "unit": "mg/dL",
+      "system": "http://unitsofmeasure.org",
+      "code": "mg/dL"
+    }
+  },
+  "hba1c": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "4548-4",
+          "display": "Hemoglobin A1c/Hemoglobin.total in Blood"
+        }
+      ],
+      "text": "HbA1c"
+    },
+    "valueQuantity": {
+      "unit": "%",
+      "system": "http://unitsofmeasure.org",
+      "code": "%"
+    }
+  },
+  "totalCholesterol": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "2093-3",
+          "display": "Cholesterol [Mass/volume] in Serum or Plasma"
+        }
+      ],
+      "text": "Total Cholesterol"
+    },
+    "valueQuantity": {
+      "unit": "mg/dL",
+      "system": "http://unitsofmeasure.org",
+      "code": "mg/dL"
+    }
+  },
+  "ldl": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "18262-6",
+          "display": "Low Density Lipoprotein Cholesterol"
+        }
+      ],
+      "text": "LDL Cholesterol"
+    },
+    "valueQuantity": {
+      "unit": "mg/dL",
+      "system": "http://unitsofmeasure.org",
+      "code": "mg/dL"
+    }
+  },
+  "hdl": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "18263-4",
+          "display": "High Density Lipoprotein Cholesterol"
+        }
+      ],
+      "text": "HDL Cholesterol"
+    },
+    "valueQuantity": {
+      "unit": "mg/dL",
+      "system": "http://unitsofmeasure.org",
+      "code": "mg/dL"
+    }
+  },
+  "triglycerides": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "2571-8",
+          "display": "Triglyceride [Mass/volume] in Serum or Plasma"
+        }
+      ],
+      "text": "Triglycerides"
+    },
+    "valueQuantity": {
+      "unit": "mg/dL",
+      "system": "http://unitsofmeasure.org",
+      "code": "mg/dL"
+    }
+  },
+  "temperature": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8310-5",
+          "display": "Body temperature"
+        }
+      ],
+      "text": "Body Temperature"
+    },
+    "valueQuantity": {
+      "unit": "C",
+      "system": "http://unitsofmeasure.org",
+      "code": "Cel"
+    }
+  },
+  "eGFR": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "33914-3",
+          "display": "Glomerular filtration rate/1.73 sq M.predicted [Volume Rate/Area] in Serum or Plasma by Creatinine-based formula (MDRD)"
+        }
+      ],
+      "text": "eGFR"
+    },
+    "valueQuantity": {
+      "unit": "mL/min/1.73m2",
+      "system": "http://unitsofmeasure.org",
+      "code": "mL/min/{1.73_m2}"
+    }
+  },
+  "fastingInsulin": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "20448-7",
+          "display": "Insulin [Units/volume] in Serum or Plasma"
+        }
+      ],
+      "text": "Fasting Insulin"
+    },
+    "valueQuantity": {
+      "unit": "uIU/mL",
+      "system": "http://unitsofmeasure.org",
+      "code": "u[IU]/mL"
+    }
+  },
+  "waistCircumference": {
+    "resourceType": "Observation",
+    "status": "final",
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "8675-3",
+          "display": "Waist Circumference at umbilicus by Tape measure"
+        }
+      ],
+      "text": "Waist Circumference"
+    },
+    "valueQuantity": {
+      "unit": "cm",
+      "system": "http://unitsofmeasure.org",
+      "code": "cm"
+    }
+  }
+}
+

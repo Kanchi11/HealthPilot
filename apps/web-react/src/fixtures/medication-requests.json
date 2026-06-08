@@ -1,0 +1,169 @@
+[
+  {
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "intent": "order",
+    "medicationCodeableConcept": {
+      "coding": [
+        {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "197806",
+          "display": "Lisinopril 10 MG Oral Tablet"
+        }
+      ],
+      "text": "Lisinopril 10mg"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "authoredOn": "__LISINOPRIL_AUTHORED__",
+    "dosageInstruction": [
+      {
+        "text": "Take one tablet by mouth once daily",
+        "timing": {
+          "repeat": {
+            "frequency": 1,
+            "period": 1,
+            "periodUnit": "d"
+          }
+        },
+        "doseAndRate": [
+          {
+            "doseQuantity": {
+              "value": 1,
+              "unit": "tablet"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resourceType": "MedicationRequest",
+    "status": "stopped",
+    "statusReason": {
+      "coding": [
+        {
+          "system": "http://snomed.info/sct",
+          "code": "182840001",
+          "display": "Drug treatment stopped - Loss of efficacy"
+        }
+      ],
+      "text": "Discontinued due to excellent glycemic control achieved through lifestyle modifications. HbA1c maintained in non-diabetic range without medication."
+    },
+    "intent": "order",
+    "medicationCodeableConcept": {
+      "coding": [
+        {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "861004",
+          "display": "Metformin 1000 MG Oral Tablet"
+        }
+      ],
+      "text": "Metformin 1000mg"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "authoredOn": "__METFORMIN_AUTHORED__",
+    "dosageInstruction": [
+      {
+        "text": "Take one tablet by mouth twice daily with meals",
+        "timing": {
+          "repeat": {
+            "frequency": 2,
+            "period": 1,
+            "periodUnit": "d"
+          }
+        },
+        "doseAndRate": [
+          {
+            "doseQuantity": {
+              "value": 1,
+              "unit": "tablet"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resourceType": "MedicationRequest",
+    "status": "active",
+    "intent": "order",
+    "medicationCodeableConcept": {
+      "coding": [
+        {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "259255",
+          "display": "Atorvastatin 20 MG Oral Tablet"
+        }
+      ],
+      "text": "Atorvastatin 20mg"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "authoredOn": "__ATORVASTATIN_AUTHORED__",
+    "dosageInstruction": [
+      {
+        "text": "Take one tablet by mouth once daily at bedtime",
+        "timing": {
+          "repeat": {
+            "frequency": 1,
+            "period": 1,
+            "periodUnit": "d"
+          }
+        },
+        "doseAndRate": [
+          {
+            "doseQuantity": {
+              "value": 1,
+              "unit": "tablet"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "resourceType": "MedicationRequest",
+    "status": "completed",
+    "intent": "order",
+    "medicationCodeableConcept": {
+      "coding": [
+        {
+          "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+          "code": "165992",
+          "display": "Amoxicillin 500 MG Oral Capsule"
+        }
+      ],
+      "text": "Amoxicillin 500mg"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "authoredOn": "__AMOXICILLIN_AUTHORED__",
+    "dosageInstruction": [
+      {
+        "text": "Take one capsule by mouth three times daily for 7 days",
+        "timing": {
+          "repeat": {
+            "frequency": 3,
+            "period": 1,
+            "periodUnit": "d"
+          }
+        },
+        "doseAndRate": [
+          {
+            "doseQuantity": {
+              "value": 1,
+              "unit": "capsule"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
+

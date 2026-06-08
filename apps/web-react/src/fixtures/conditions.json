@@ -1,0 +1,210 @@
+[
+  {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active",
+          "display": "Active"
+        }
+      ]
+    },
+    "verificationStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        }
+      ]
+    },
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "64572001",
+            "display": "Disease"
+          }
+        ]
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://hl7.org/fhir/sid/icd-10",
+          "code": "E66.9",
+          "display": "Obesity, unspecified"
+        }
+      ],
+      "text": "Obesity"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "onsetDateTime": "__OBESITY_ONSET__",
+    "recordedDate": "__OBESITY_RECORDED__",
+    "note": [
+      {
+        "text": "Patient started weight loss program. Currently showing excellent progress with 35kg weight loss over 12 months (120kg → 85kg). BMI improved from 38.0 to 27.0. Patient has transitioned from obesity class II to overweight category with significant improvements in cardiovascular health markers."
+      }
+    ]
+  },
+  {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active",
+          "display": "Active"
+        }
+      ]
+    },
+    "verificationStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        }
+      ]
+    },
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "64572001",
+            "display": "Disease"
+          }
+        ]
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://hl7.org/fhir/sid/icd-10",
+          "code": "I10",
+          "display": "Essential (primary) hypertension"
+        }
+      ],
+      "text": "Hypertension"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "onsetDateTime": "__HYPERTENSION_ONSET__",
+    "recordedDate": "__HYPERTENSION_RECORDED__",
+    "note": [
+      {
+        "text": "Blood pressure has improved significantly with weight loss. Started at 145/95 mmHg (Stage 2 hypertension), now at 125/80 mmHg (near normal range). Patient continues on antihypertensive medication with reduced dosage. May consider medication reduction or discontinuation if BP remains controlled."
+      }
+    ]
+  },
+  {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active",
+          "display": "Active"
+        }
+      ]
+    },
+    "verificationStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        }
+      ]
+    },
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "64572001",
+            "display": "Disease"
+          }
+        ]
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://hl7.org/fhir/sid/icd-10",
+          "code": "E11.9",
+          "display": "Type 2 diabetes mellitus without complications"
+        }
+      ],
+      "text": "Type 2 Diabetes"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "onsetDateTime": "__DIABETES_ONSET__",
+    "recordedDate": "__DIABETES_RECORDED__",
+    "note": [
+      {
+        "text": "Diabetes management has significantly improved with weight loss and lifestyle modifications. Fasting glucose decreased from 125 mg/dL (prediabetic) to 95 mg/dL (normal). HbA1c improved from 8.2% to 5.4% (now in non-diabetic range). Metformin was discontinued as patient is maintaining excellent glycemic control through lifestyle modifications alone. Continued quarterly monitoring of HbA1c and glucose recommended."
+      }
+    ]
+  },
+  {
+    "resourceType": "Condition",
+    "clinicalStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-clinical",
+          "code": "active",
+          "display": "Active"
+        }
+      ]
+    },
+    "verificationStatus": {
+      "coding": [
+        {
+          "system": "http://terminology.hl7.org/CodeSystem/condition-ver-status",
+          "code": "confirmed",
+          "display": "Confirmed"
+        }
+      ]
+    },
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://snomed.info/sct",
+            "code": "64572001",
+            "display": "Disease"
+          }
+        ]
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://hl7.org/fhir/sid/icd-10",
+          "code": "E78.5",
+          "display": "Hyperlipidemia, unspecified"
+        }
+      ],
+      "text": "Hyperlipidemia"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "onsetDateTime": "__HYPERLIPIDEMIA_ONSET__",
+    "recordedDate": "__HYPERLIPIDEMIA_RECORDED__",
+    "note": [
+      {
+        "text": "Lipid profile has shown marked improvement with weight loss and dietary changes. Total cholesterol decreased from 240 to 180 mg/dL, LDL from 160 to 100 mg/dL, HDL increased from 35 to 50 mg/dL, and triglycerides decreased from 200 to 120 mg/dL. Patient continues on statin therapy with excellent response."
+      }
+    ]
+  }
+]

@@ -1,0 +1,564 @@
+[
+  {
+    "resourceType": "DiagnosticReport",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+            "code": "LAB",
+            "display": "Laboratory"
+          }
+        ],
+        "text": "Laboratory"
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "24323-8",
+          "display": "Comprehensive metabolic panel"
+        }
+      ],
+      "text": "Comprehensive Metabolic Panel"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "effectiveDateTime": "__LAB_14_MONTHS_AGO__",
+    "issued": "__LAB_14_MONTHS_AGO__",
+    "result": [
+      {
+        "reference": "Observation/PLACEHOLDER_GLUCOSE_DEC2023"
+      }
+    ],
+    "conclusion": "Fasting glucose 125 mg/dL (prediabetic range). Renal function normal. Electrolytes within normal limits. Patient starting comprehensive weight loss program. Follow-up labs in 3 months."
+  },
+  {
+    "resourceType": "DiagnosticReport",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+            "code": "LAB",
+            "display": "Laboratory"
+          }
+        ],
+        "text": "Laboratory"
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "24323-8",
+          "display": "Comprehensive metabolic panel"
+        }
+      ],
+      "text": "Comprehensive Metabolic Panel"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "effectiveDateTime": "__LAB_11_MONTHS_AGO__",
+    "issued": "__LAB_11_MONTHS_AGO__",
+    "result": [
+      {
+        "reference": "Observation/PLACEHOLDER_GLUCOSE_MAR2024"
+      }
+    ],
+    "conclusion": "Improvement noted. Fasting glucose 118 mg/dL (down from 125). Patient has lost 8.2kg in 3 months. HbA1c 6.0% (improved from 6.2%). All other values within normal limits. Excellent progress. Continue current plan."
+  },
+  {
+    "resourceType": "DiagnosticReport",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+            "code": "LAB",
+            "display": "Laboratory"
+          }
+        ],
+        "text": "Laboratory"
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "24323-8",
+          "display": "Comprehensive metabolic panel"
+        }
+      ],
+      "text": "Comprehensive Metabolic Panel"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "effectiveDateTime": "__LAB_8_MONTHS_AGO__",
+    "issued": "__LAB_8_MONTHS_AGO__",
+    "result": [
+      {
+        "reference": "Observation/PLACEHOLDER_GLUCOSE_JUN2024"
+      }
+    ],
+    "conclusion": "Continued improvement. Fasting glucose 108 mg/dL. Patient has lost 14.5kg in 6 months (total). HbA1c 5.7% (now below prediabetic threshold). Kidney function excellent. Liver enzymes improved. Patient showing outstanding adherence to weight loss program."
+  },
+  {
+    "resourceType": "DiagnosticReport",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+            "code": "LAB",
+            "display": "Laboratory"
+          }
+        ],
+        "text": "Laboratory"
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "24323-8",
+          "display": "Comprehensive metabolic panel"
+        }
+      ],
+      "text": "Comprehensive Metabolic Panel"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "effectiveDateTime": "__LAB_5_MONTHS_AGO__",
+    "issued": "__LAB_5_MONTHS_AGO__",
+    "result": [
+      {
+        "reference": "Observation/PLACEHOLDER_GLUCOSE_SEP2024"
+      }
+    ],
+    "conclusion": "Significant metabolic improvement. Fasting glucose 102 mg/dL (normal range). Patient has lost 22.7kg in 9 months. HbA1c 5.5% (normal). All metabolic markers within normal limits. Patient's diabetes appears well-controlled with current regimen. Discuss potential medication reduction at next visit."
+  },
+  {
+    "resourceType": "DiagnosticReport",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+            "code": "LAB",
+            "display": "Laboratory"
+          }
+        ],
+        "text": "Laboratory"
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "24323-8",
+          "display": "Comprehensive metabolic panel"
+        }
+      ],
+      "text": "Comprehensive Metabolic Panel"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "effectiveDateTime": "__LAB_2_MONTHS_AGO__",
+    "issued": "__LAB_2_MONTHS_AGO__",
+    "result": [
+      {
+        "reference": "Observation/PLACEHOLDER_GLUCOSE_DEC2024"
+      }
+    ],
+    "conclusion": "Outstanding results! Fasting glucose 95 mg/dL (optimal). Patient has achieved 35kg weight loss over 12 months (goal met). HbA1c 5.4% (normal). All values optimal. Patient has successfully transitioned from prediabetic/diabetic state to normal glucose metabolism through lifestyle modifications. Recommend continuing current maintenance plan. Consider transitioning to lifestyle management only for diabetes if glucose remains stable."
+  },
+  {
+    "resourceType": "DiagnosticReport",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+            "code": "LAB",
+            "display": "Laboratory"
+          }
+        ],
+        "text": "Laboratory"
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "24356-8",
+          "display": "Lipid panel"
+        }
+      ],
+      "text": "Lipid Panel"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "effectiveDateTime": "__LAB_14_MONTHS_AGO__",
+    "issued": "__LAB_14_MONTHS_AGO__",
+    "conclusion": "Baseline lipid panel at start of weight loss program. Total cholesterol 240 mg/dL (high), LDL 160 mg/dL (high), HDL 35 mg/dL (low), Triglycerides 200 mg/dL (borderline high). Patient on statin therapy. Recommend lifestyle modifications including weight loss, increased physical activity, and dietary changes focusing on reducing saturated fats."
+  },
+  {
+    "resourceType": "DiagnosticReport",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+            "code": "LAB",
+            "display": "Laboratory"
+          }
+        ],
+        "text": "Laboratory"
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "24356-8",
+          "display": "Lipid panel"
+        }
+      ],
+      "text": "Lipid Panel"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "effectiveDateTime": "__LAB_11_MONTHS_AGO__",
+    "issued": "__LAB_11_MONTHS_AGO__",
+    "conclusion": "Improved lipid panel at 3-month follow-up. Total cholesterol 220 mg/dL (down from 240), LDL 140 mg/dL (improved), HDL 40 mg/dL (improved), Triglycerides 175 mg/dL (improved). Patient has lost 8.2kg. Continue statin therapy and lifestyle modifications. Trending in right direction."
+  },
+  {
+    "resourceType": "DiagnosticReport",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+            "code": "LAB",
+            "display": "Laboratory"
+          }
+        ],
+        "text": "Laboratory"
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "24356-8",
+          "display": "Lipid panel"
+        }
+      ],
+      "text": "Lipid Panel"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "effectiveDateTime": "__LAB_8_MONTHS_AGO__",
+    "issued": "__LAB_8_MONTHS_AGO__",
+    "conclusion": "Continued lipid improvement at 6-month follow-up. Total cholesterol 200 mg/dL (now borderline), LDL 120 mg/dL (near optimal), HDL 45 mg/dL (improving), Triglycerides 150 mg/dL (normal range). Patient has lost 14.5kg total. Excellent response to combined pharmacotherapy and lifestyle intervention. Continue current plan."
+  },
+  {
+    "resourceType": "DiagnosticReport",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+            "code": "LAB",
+            "display": "Laboratory"
+          }
+        ],
+        "text": "Laboratory"
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "24356-8",
+          "display": "Lipid panel"
+        }
+      ],
+      "text": "Lipid Panel"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "effectiveDateTime": "__LAB_5_MONTHS_AGO__",
+    "issued": "__LAB_5_MONTHS_AGO__",
+    "conclusion": "Near-optimal lipid panel at 9-month follow-up. Total cholesterol 190 mg/dL (desirable), LDL 110 mg/dL (near optimal), HDL 48 mg/dL (improving), Triglycerides 135 mg/dL (normal). Patient has lost 22.7kg total. Cardiovascular risk profile substantially improved. Lipid goals nearly achieved."
+  },
+  {
+    "resourceType": "DiagnosticReport",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+            "code": "LAB",
+            "display": "Laboratory"
+          }
+        ],
+        "text": "Laboratory"
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "24356-8",
+          "display": "Lipid panel"
+        }
+      ],
+      "text": "Lipid Panel"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "effectiveDateTime": "__LAB_2_MONTHS_AGO__",
+    "issued": "__LAB_2_MONTHS_AGO__",
+    "conclusion": "Excellent lipid panel at 12-month follow-up. Total cholesterol 180 mg/dL (desirable), LDL 100 mg/dL (optimal), HDL 50 mg/dL (normal), Triglycerides 120 mg/dL (normal). Patient has achieved 35kg weight loss. All lipid goals achieved. Cardiovascular risk significantly reduced. Outstanding results from combined statin therapy and comprehensive lifestyle modifications. Continue current statin dose and maintain lifestyle changes."
+  },
+  {
+    "resourceType": "DiagnosticReport",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+            "code": "LAB",
+            "display": "Laboratory"
+          }
+        ],
+        "text": "Laboratory"
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "24320-4",
+          "display": "Complete blood count"
+        }
+      ],
+      "text": "Complete Blood Count (CBC)"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "effectiveDateTime": "__LAB_CBC__",
+    "issued": "__LAB_CBC__",
+    "conclusion": "Complete blood count within normal limits. Hemoglobin 14.2 g/dL, hematocrit 42%, white blood cell count 6.8 K/uL, platelets 245 K/uL. No signs of anemia or other hematologic abnormalities. Patient's overall health status excellent."
+  },
+  {
+    "resourceType": "DiagnosticReport",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+            "code": "LAB",
+            "display": "Laboratory"
+          }
+        ],
+        "text": "Laboratory"
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "24362-6",
+          "display": "Renal function panel"
+        }
+      ],
+      "text": "Kidney Function Panel"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "effectiveDateTime": "__LAB_14_MONTHS_AGO__",
+    "issued": "__LAB_14_MONTHS_AGO__",
+    "result": [
+      {
+        "reference": "Observation/PLACEHOLDER_EGFR_DEC2023"
+      }
+    ],
+    "conclusion": "Baseline kidney function panel. eGFR 85 mL/min/1.73m² (normal kidney function). Creatinine 1.0 mg/dL. No evidence of kidney disease. Patient starting metformin for diabetes - dose appropriate for kidney function. Continue monitoring kidney function quarterly."
+  },
+  {
+    "resourceType": "DiagnosticReport",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+            "code": "LAB",
+            "display": "Laboratory"
+          }
+        ],
+        "text": "Laboratory"
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "24362-6",
+          "display": "Renal function panel"
+        }
+      ],
+      "text": "Kidney Function Panel"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "effectiveDateTime": "__LAB_11_MONTHS_AGO__",
+    "issued": "__LAB_11_MONTHS_AGO__",
+    "result": [
+      {
+        "reference": "Observation/PLACEHOLDER_EGFR_MAR2024"
+      }
+    ],
+    "conclusion": "Follow-up kidney function panel at 3 months. eGFR 86 mL/min/1.73m² (stable, normal). Creatinine 0.98 mg/dL. Kidney function remains excellent. Metformin continues to be safe at current dose. Patient has lost 8.2kg with no adverse effects on kidney function."
+  },
+  {
+    "resourceType": "DiagnosticReport",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+            "code": "LAB",
+            "display": "Laboratory"
+          }
+        ],
+        "text": "Laboratory"
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "24362-6",
+          "display": "Renal function panel"
+        }
+      ],
+      "text": "Kidney Function Panel"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "effectiveDateTime": "__LAB_8_MONTHS_AGO__",
+    "issued": "__LAB_8_MONTHS_AGO__",
+    "result": [
+      {
+        "reference": "Observation/PLACEHOLDER_EGFR_JUN2024"
+      }
+    ],
+    "conclusion": "6-month kidney function panel. eGFR 87 mL/min/1.73m² (improved). Creatinine 0.96 mg/dL. Kidney function showing improvement with weight loss (14.5kg total). No concerns with metformin use. Continue current medication regimen."
+  },
+  {
+    "resourceType": "DiagnosticReport",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+            "code": "LAB",
+            "display": "Laboratory"
+          }
+        ],
+        "text": "Laboratory"
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "24362-6",
+          "display": "Renal function panel"
+        }
+      ],
+      "text": "Kidney Function Panel"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "effectiveDateTime": "__LAB_5_MONTHS_AGO__",
+    "issued": "__LAB_5_MONTHS_AGO__",
+    "result": [
+      {
+        "reference": "Observation/PLACEHOLDER_EGFR_SEP2024"
+      }
+    ],
+    "conclusion": "9-month kidney function panel. eGFR 89 mL/min/1.73m² (continued improvement). Creatinine 0.94 mg/dL. Excellent kidney function with significant weight loss (22.7kg total). Metformin remains safe and appropriate. No medication adjustments needed."
+  },
+  {
+    "resourceType": "DiagnosticReport",
+    "status": "final",
+    "category": [
+      {
+        "coding": [
+          {
+            "system": "http://terminology.hl7.org/CodeSystem/v2-0074",
+            "code": "LAB",
+            "display": "Laboratory"
+          }
+        ],
+        "text": "Laboratory"
+      }
+    ],
+    "code": {
+      "coding": [
+        {
+          "system": "http://loinc.org",
+          "code": "24362-6",
+          "display": "Renal function panel"
+        }
+      ],
+      "text": "Kidney Function Panel"
+    },
+    "subject": {
+      "reference": "Patient/PLACEHOLDER"
+    },
+    "effectiveDateTime": "__LAB_2_MONTHS_AGO__",
+    "issued": "__LAB_2_MONTHS_AGO__",
+    "result": [
+      {
+        "reference": "Observation/PLACEHOLDER_EGFR_DEC2024"
+      }
+    ],
+    "conclusion": "12-month kidney function panel. eGFR 90 mL/min/1.73m² (excellent, improved from baseline). Creatinine 0.92 mg/dL. Outstanding kidney function after 35kg weight loss. No evidence of diabetic nephropathy. Metformin was previously well-tolerated and has since been discontinued due to excellent glycemic control achieved through lifestyle modifications. Patient's metabolic improvements have positively impacted kidney health."
+  }
+]
